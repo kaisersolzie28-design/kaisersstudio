@@ -1,0 +1,14 @@
+# Environments
+venv/
+.env
+
+# Streamlit local config & cache override
+config/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Local production assets and compiles
+storage/
+/tmp/
